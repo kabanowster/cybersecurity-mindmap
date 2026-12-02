@@ -5,11 +5,10 @@ tags:
   - script
 htb:
   - https://academy.hackthebox.com/app/module/24/section/684#file-encryption-on-windows
+www: https://www.powershellgallery.com/packages/DRTools/4.0.2.3/Content/Functions%5CInvoke-AESEncryption.ps1
 ---
-[Invoke-AESEncryption.ps1](https://www.powershellgallery.com/packages/DRTools/4.0.2.3/Content/Functions%5CInvoke-AESEncryption.ps1)
+Encrypt files wiht [[AES]]
 
 ```powershell
 Import-Module .\Invoke-AESEncryption.ps1
 ```
-
-[[AES]]
