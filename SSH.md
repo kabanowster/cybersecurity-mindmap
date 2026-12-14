@@ -1,6 +1,5 @@
 ---
 tags:
-  - windows
   - linux
   - protocol
 ---
